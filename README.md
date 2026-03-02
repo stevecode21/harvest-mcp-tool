@@ -104,7 +104,7 @@ Paste the following into the file. **Replace `YOUR_ACCOUNT_ID` and `YOUR_API_TOK
         "HARVEST_ACCOUNT_ID",
         "-e",
         "HARVEST_TOKEN",
-        "stevecode21/harvest-mcp-tool"
+        "harvest-mcp-tool"
       ],
       "env": {
         "HARVEST_ACCOUNT_ID": "YOUR_ACCOUNT_ID",
@@ -195,13 +195,13 @@ If you want to build or modify this tool locally:
 
 ```bash
 # Clone the repo
-git clone git@github.com:stevecode21/harvest-mcp-tool.git
+git clone https://github.com/harvest-mcp-tool/harvest-mcp-tool.git
 cd harvest-mcp-tool
 
 # Build the Docker image locally
 docker build -t harvest-mcp-tool .
 
-# Then use "harvest-mcp-tool" instead of "stevecode21/harvest-mcp-tool" in your config
+# Then use "harvest-mcp-tool" in your config
 ```
 
 **Tech stack:**
